@@ -1,4 +1,4 @@
-🛡️ Spam SMS / Email Detector
+## 🛡️ Spam SMS / Email Detector
 
 A machine learning web application that classifies SMS and email messages as spam or legitimate (ham) in real time using Natural Language Processing and supervised learning.
 
